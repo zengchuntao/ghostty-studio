@@ -1,0 +1,25 @@
+# Termius Dark — deep navy background with emerald cursor, bold-bright highlights, and crisp Termius ANSI accents.
+background = #141729
+foreground = #eef2f7
+cursor-color = #21b568
+cursor-text = #141729
+selection-background = #2a3d66
+selection-foreground = #ffffff
+bold-color = bright
+
+palette = 0=#2a2f45
+palette = 1=#ff5c6c
+palette = 2=#27d77a
+palette = 3=#ffd466
+palette = 4=#4eb4ff
+palette = 5=#c08eff
+palette = 6=#22f7dc
+palette = 7=#d8e1ec
+palette = 8=#6c7899
+palette = 9=#ff7a88
+palette = 10=#4bf29c
+palette = 11=#ffe58f
+palette = 12=#7ccaff
+palette = 13=#d6b0ff
+palette = 14=#66ffec
+palette = 15=#ffffff

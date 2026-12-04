@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Before and after comparison showing Ghostty Studio macOS font highlight and color crispness improvements">
+  <defs>
+    <linearGradient id="compBg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f1e"/>
+      <stop offset="100%" stop-color="#11172d"/>
+    </linearGradient>
+
+    <linearGradient id="afterBorder" x1="628" y1="68" x2="1168" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27d77a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4eb4ff" stop-opacity="0.70"/>
+    </linearGradient>
+
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21b568"/>
+      <stop offset="100%" stop-color="#45a8fa"/>
+    </linearGradient>
+
+    <radialGradient id="rightAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 220) scale(340 200)">
+      <stop offset="0%" stop-color="#21b568" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#21b568" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+
+    <clipPath id="compClip">
+      <rect x="0" y="0" width="1200" height="420" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#compClip)">
+    <!-- Canvas Background -->
+    <rect x="0" y="0" width="1200" height="420" fill="url(#compBg)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#rightAura)"/>
+
+    <!-- Top Header -->
+    <text x="34" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', sans-serif" font-size="16" font-weight="700" fill="#eef2f7">macOS Typography &amp; Highlight Rendering</text>
+    <rect x="378" y="23" width="256" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+    <text x="506" y="38.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" font-weight="500" fill="#9aa6c4">Termius Dark (#141729) · Same ANSI Output</text>
+
+    <!-- ==================== LEFT CARD: BEFORE ==================== -->
+    <g filter="url(#cardShadow)">
+      <rect x="32" y="66" width="540" height="328" rx="13" fill="#141729" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <!-- Card Header -->
+      <path d="M32 79 C32 71.8 37.8 66 45 66 H559 C566.2 66 572 71.8 572 79 V104 H32 Z" fill="#1a1e33"/>
+      <line x1="32" y1="104" x2="572" y2="104" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+      <circle cx="50" cy="85" r="4.5" fill="#e06c75"/>
+      <text x="64" y="89" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#d0d6e4">BEFORE · Default Ghostty on macOS</text>
+      <rect x="466" y="75" width="92" height="20" rx="10" fill="#ff5c6c" fill-opacity="0.14" stroke="#ff5c6c" stroke-opacity="0.32" stroke-width="0.8"/>
+      <text x="512" y="88.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" font-weight="600" fill="#f28b96">Flat &amp; Washed</text>
+
+      <!-- Terminal Content (Simulated Default Issues) -->
+      <g font-family="'JetBrainsMono Nerd Font Mono', 'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="12">
+        <!-- Issue 1: Flat unbrightened bold heading -->
+        <text x="50" y="136" fill="#bfc7d4">## Release Pipeline  (bold-color unset)</text>
+        <!-- Callout tag right -->
+        <rect x="404" y="122" width="150" height="20" rx="5" fill="#ff5c6c" fill-opacity="0.13" stroke="#ff5c6c" stroke-opacity="0.32" stroke-width="0.7"/>
+        <text x="479" y="135.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="500" fill="#f398a2">Bold stays dull gray</text>
+
+        <!-- Issue 2: minimum-contrast=4.5 washing muted text to harsh bright grey -->
+        <text x="50" y="168" fill="#adb5c4">// checked 14ms ago · 0 warnings</text>
+        <rect x="404" y="154" width="150" height="20" rx="5" fill="#ffb86c" fill-opacity="0.13" stroke="#ffb86c" stroke-opacity="0.32" stroke-width="0.7"/>
+        <text x="479" y="167.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="500" fill="#f5c98e">Muted text washed bright</text>
+
+        <!-- Issue 3: native alpha-blending dark haloes & muted chroma -->
+        <text x="50" y="206">
+          <tspan fill="#2b8c5c" stroke="#080a12" stroke-width="0.45" paint-order="stroke">PASS</tspan>
+          <tspan fill="#c5ccd6">  build </tspan>
+          <tspan fill="#2d9491" stroke="#080a12" stroke-width="0.45" paint-order="stroke">v1.4.0</tspan>
+          <tspan fill="#adb5c4">  (1.18s)</tspan>
+        </text>
+        <text x="50" y="232">
+          <tspan fill="#b8984c" stroke="#080a12" stroke-width="0.45" paint-order="stroke">WARN</tspan>
+          <tspan fill="#c5ccd6">  cache miss in </tspan>
+          <tspan fill="#4884ba" stroke="#080a12" stroke-width="0.45" paint-order="stroke">fonts.zig</tspan>
+        </text>
+        <text x="50" y="258">
+          <tspan fill="#8a6eb8" stroke="#080a12" stroke-width="0.45" paint-order="stroke">async</tspan>
+          <tspan fill="#c5ccd6"> func </tspan>
+          <tspan fill="#4884ba" stroke="#080a12" stroke-width="0.45" paint-order="stroke">applyTheme</tspan>
+          <tspan fill="#c5ccd6">(scope)</tspan>
+        </text>
+        <rect x="404" y="217" width="150" height="20" rx="5" fill="#ffb86c" fill-opacity="0.13" stroke="#ffb86c" stroke-opacity="0.32" stroke-width="0.7"/>
+        <text x="479" y="230.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="500" fill="#f5c98e">Dark haloes on accents</text>
+
+        <text x="50" y="294">
+          <tspan fill="#2b8c5c">❯ </tspan>
+          <tspan fill="#c5ccd6">git log --oneline -n 1</tspan>
+        </text>
+        <text x="50" y="316">
+          <tspan fill="#b8984c">8f4e2a1</tspan>
+          <tspan fill="#adb5c4"> feat: per-window OSC colors</tspan>
+        </text>
+      </g>
+
+      <!-- Bottom Config Strip (rounded bottom corners matching card rx=13) -->
+      <path d="M32 340 H572 V381 C572 388.2 566.2 394 559 394 H45 C37.8 394 32 388.2 32 381 Z" fill="#101323" fill-opacity="0.82"/>
+      <line x1="32" y1="340" x2="572" y2="340" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="32" y="66" width="540" height="328" rx="13" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" fill="none"/>
+      <g font-family="'SF Mono', Menlo, monospace" font-size="10">
+        <rect x="44" y="355" width="152" height="24" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.7"/>
+        <text x="120" y="370.5" text-anchor="middle" fill="#9da7bf">bold-color = (unset)</text>
+
+        <rect x="204" y="355" width="182" height="24" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.7"/>
+        <text x="295" y="370.5" text-anchor="middle" fill="#9da7bf">alpha-blending = native</text>
+
+        <rect x="394" y="355" width="166" height="24" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.7"/>
+        <text x="477" y="370.5" text-anchor="middle" fill="#9da7bf">minimum-contrast = 4.5</text>
+      </g>
+    </g>
+
+    <!-- ==================== CENTER ARROW ==================== -->
+    <g>
+      <circle cx="600" cy="230" r="18" fill="url(#arrowGrad)"/>
+      <path d="M593 230 H607 M602 224.5 L607.5 230 L602 235.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+
+    <!-- ==================== RIGHT CARD: AFTER ==================== -->
+    <g filter="url(#cardShadow)">
+      <rect x="628" y="66" width="540" height="328" rx="13" fill="#141729" stroke="url(#afterBorder)" stroke-width="1.3"/>
+      <!-- Card Header -->
+      <path d="M628 79 C628 71.8 633.8 66 641 66 H1155 C1162.2 66 1168 71.8 1168 79 V104 H628 Z" fill="#1a2138"/>
+      <line x1="628" y1="104" x2="1168" y2="104" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+
+      <circle cx="646" cy="85" r="4.5" fill="#27d77a"/>
+      <text x="660" y="89" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="700" fill="#ffffff">AFTER · Ghostty Studio (Termius Crispness)</text>
+      <rect x="1054" y="75" width="100" height="20" rx="10" fill="#21b568" fill-opacity="0.20" stroke="#27d77a" stroke-opacity="0.55" stroke-width="0.8"/>
+      <text x="1104" y="88.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" font-weight="600" fill="#5ff5a8">Crisp &amp; Vivid</text>
+
+      <!-- Terminal Content (Upgraded Termius Crispness) -->
+      <g font-family="'JetBrainsMono Nerd Font Mono', 'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="12">
+        <!-- Fix 1: Luminous pure-white bold heading -->
+        <text x="646" y="136" fill="#ffffff" font-weight="700">## Release Pipeline  (bold-color = bright)</text>
+        <rect x="1002" y="122" width="150" height="20" rx="5" fill="#21b568" fill-opacity="0.18" stroke="#27d77a" stroke-opacity="0.45" stroke-width="0.7"/>
+        <text x="1077" y="135.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="600" fill="#5ff5a8">Crisp bright bold pop</text>
+
+        <!-- Fix 2: Clean recessive muted metadata -->
+        <text x="646" y="168" fill="#6c7899">// checked 14ms ago · 0 warnings</text>
+        <rect x="1002" y="154" width="150" height="20" rx="5" fill="#4eb4ff" fill-opacity="0.16" stroke="#4eb4ff" stroke-opacity="0.45" stroke-width="0.7"/>
+        <text x="1077" y="167.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="600" fill="#8fd0ff">Clean depth hierarchy</text>
+
+        <!-- Fix 3: Luminous halo-free colored syntax -->
+        <text x="646" y="206">
+          <tspan fill="#4bf29c" font-weight="700">PASS</tspan>
+          <tspan fill="#eef2f7">  build </tspan>
+          <tspan fill="#66ffec" font-weight="700">v1.4.0</tspan>
+          <tspan fill="#6c7899">  (1.18s)</tspan>
+        </text>
+        <text x="646" y="232">
+          <tspan fill="#ffe58f" font-weight="700">WARN</tspan>
+          <tspan fill="#eef2f7">  cache miss in </tspan>
+          <tspan fill="#7ccaff" font-weight="600">fonts.zig</tspan>
+        </text>
+        <text x="646" y="258">
+          <tspan fill="#d6b0ff" font-weight="700">async</tspan>
+          <tspan fill="#eef2f7"> func </tspan>
+          <tspan fill="#7ccaff" font-weight="700">applyTheme</tspan>
+          <tspan fill="#eef2f7">(scope)</tspan>
+        </text>
+        <rect x="1002" y="217" width="150" height="20" rx="5" fill="#22f7dc" fill-opacity="0.15" stroke="#22f7dc" stroke-opacity="0.42" stroke-width="0.7"/>
+        <text x="1077" y="230.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" font-weight="600" fill="#66ffec">Zero dark haloes</text>
+
+        <text x="646" y="294">
+          <tspan fill="#27d77a" font-weight="700">❯ </tspan>
+          <tspan fill="#ffffff" font-weight="600">git log --oneline -n 1</tspan>
+        </text>
+        <text x="646" y="316">
+          <tspan fill="#ffd466" font-weight="700">8f4e2a1</tspan>
+          <tspan fill="#eef2f7"> feat: per-window OSC colors</tspan>
+        </text>
+      </g>
+
+      <!-- Bottom Config Strip (rounded bottom corners matching card rx=13) -->
+      <path d="M628 340 H1168 V381 C1168 388.2 1162.2 394 1155 394 H641 C633.8 394 628 388.2 628 381 Z" fill="#101529" fill-opacity="0.86"/>
+      <line x1="628" y1="340" x2="1168" y2="340" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+      <rect x="628" y="66" width="540" height="328" rx="13" stroke="url(#afterBorder)" stroke-width="1.3" fill="none"/>
+      <g font-family="'SF Mono', Menlo, monospace" font-size="9.7">
+        <rect x="638" y="355" width="138" height="24" rx="6" fill="#21b568" fill-opacity="0.16" stroke="#27d77a" stroke-opacity="0.45" stroke-width="0.8"/>
+        <text x="707" y="370.5" text-anchor="middle" fill="#5ff5a8" font-weight="600">bold-color = bright</text>
+
+        <rect x="783" y="355" width="218" height="24" rx="6" fill="#22f7dc" fill-opacity="0.13" stroke="#22f7dc" stroke-opacity="0.40" stroke-width="0.8"/>
+        <text x="892" y="370.5" text-anchor="middle" fill="#66ffec" font-weight="600">alpha-blending = linear-corrected</text>
+
+        <rect x="1008" y="355" width="150" height="24" rx="6" fill="#4eb4ff" fill-opacity="0.16" stroke="#4eb4ff" stroke-opacity="0.45" stroke-width="0.8"/>
+        <text x="1083" y="370.5" text-anchor="middle" fill="#8fd0ff" font-weight="600">minimum-contrast = 1.8</text>
+      </g>
+    </g>
+
+    <!-- Outer subtle canvas frame -->
+    <rect x="0.5" y="0.5" width="1199" height="419" rx="17.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+</svg>

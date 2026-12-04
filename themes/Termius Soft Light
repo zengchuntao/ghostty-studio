@@ -1,0 +1,25 @@
+# Termius Soft Light — crisp daylight counterpart with WCAG AA high-contrast Termius accents.
+background = #f6f7fb
+foreground = #1e2235
+cursor-color = #1f8ef2
+cursor-text = #f6f7fb
+selection-background = #d6e6ff
+selection-foreground = #141729
+bold-color = bright
+
+palette = 0=#1e2235
+palette = 1=#c92a3e
+palette = 2=#137a47
+palette = 3=#945f00
+palette = 4=#155eb8
+palette = 5=#7344c4
+palette = 6=#0b727a
+palette = 7=#4f5870
+palette = 8=#5e6782
+palette = 9=#d61f45
+palette = 10=#0f824b
+palette = 11=#a16400
+palette = 12=#1c6fd6
+palette = 13=#8249d6
+palette = 14=#097d80
+palette = 15=#2c324a

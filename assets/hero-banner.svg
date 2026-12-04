@@ -1,0 +1,605 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" fill="none" role="img" aria-label="Ghostty Studio — Native macOS menu bar theme and typography studio showing Termius Dark and Termius Soft Light windows side-by-side">
+  <defs>
+    <!-- Canvas background -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0e1b"/>
+      <stop offset="50%" stop-color="#10172b"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+
+    <!-- Ambient macOS wallpaper glows -->
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 180) rotate(30) scale(460 320)">
+      <stop offset="0%" stop-color="#21b568" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#21b568" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAzure" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) rotate(-20) scale(460 360)">
+      <stop offset="0%" stop-color="#45a9f9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#45a9f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 540) scale(420 240)">
+      <stop offset="0%" stop-color="#b084eb" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#b084eb" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brand mark gradient matching StudioRootView.swift -->
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21b568"/>
+      <stop offset="100%" stop-color="#45a8fa"/>
+    </linearGradient>
+
+    <!-- Frosted floating panel background -->
+    <linearGradient id="panelBg" x1="816" y1="46" x2="1168" y2="612" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d2236" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#131726" stop-opacity="0.97"/>
+    </linearGradient>
+
+    <!-- Active theme row tint -->
+    <linearGradient id="activeRowGrad" x1="830" y1="242" x2="1154" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21b568" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#45a9f9" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+
+    <!-- Drop shadows -->
+    <filter id="winShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#02040a" flood-opacity="0.58"/>
+    </filter>
+    <filter id="panelShadow" x="-14%" y="-8%" width="128%" height="120%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.72"/>
+    </filter>
+
+    <!-- Clips -->
+    <clipPath id="canvasClip">
+      <rect x="0" y="0" width="1200" height="640" rx="18"/>
+    </clipPath>
+    <clipPath id="win1Clip">
+      <rect x="34" y="62" width="424" height="516" rx="13"/>
+    </clipPath>
+    <clipPath id="win2Clip">
+      <rect x="476" y="84" width="388" height="494" rx="13"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Desktop Wallpaper -->
+    <rect x="0" y="0" width="1200" height="640" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="640" fill="url(#glowEmerald)"/>
+    <rect x="0" y="0" width="1200" height="640" fill="url(#glowAzure)"/>
+    <rect x="0" y="0" width="1200" height="640" fill="url(#glowViolet)"/>
+    <rect x="0" y="0" width="1200" height="640" fill="url(#dotGrid)"/>
+
+    <!-- ==================== MACOS MENU BAR ==================== -->
+    <rect x="0" y="0" width="1200" height="32" fill="#121626" fill-opacity="0.88"/>
+    <line x1="0" y1="32" x2="1200" y2="32" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+
+    <!-- Left menu items -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="12" fill="#eef2f7">
+      <!-- Stylized minimal emblem -->
+      <circle cx="24" cy="16" r="5" fill="#eef2f7" fill-opacity="0.9"/>
+      <text x="44" y="20" font-weight="700" fill="#ffffff">Ghostty</text>
+      <text x="104" y="20" font-weight="400" fill="#eef2f7" fill-opacity="0.72">File</text>
+      <text x="139" y="20" font-weight="400" fill="#eef2f7" fill-opacity="0.72">Edit</text>
+      <text x="176" y="20" font-weight="400" fill="#eef2f7" fill-opacity="0.72">View</text>
+      <text x="217" y="20" font-weight="400" fill="#eef2f7" fill-opacity="0.72">Window</text>
+      <text x="277" y="20" font-weight="400" fill="#eef2f7" fill-opacity="0.72">Help</text>
+    </g>
+
+    <!-- Right status items -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#eef2f7">
+      <!-- Active Ghostty Studio menu bar status item (centered above floating panel at x=992) -->
+      <rect x="974" y="4" width="36" height="24" rx="6" fill="#ffffff" fill-opacity="0.16" stroke="#45a8fa" stroke-opacity="0.55" stroke-width="1"/>
+      <!-- Palette glyph inside menu bar item -->
+      <g transform="translate(984, 8)">
+        <path d="M8 1C4.1 1 1 3.9 1 7.6C1 11.2 3.9 14 7.5 14C8.6 14 9.2 13.3 9.2 12.5C9.2 12.1 9.0 11.7 8.8 11.4C8.6 11.1 8.5 10.8 8.5 10.5C8.5 9.8 9.0 9.3 9.7 9.3H11.2C13.3 9.3 15 7.7 15 5.6C15 3.0 11.9 1 8 1Z" fill="#ffffff" fill-opacity="0.94"/>
+        <circle cx="5.0" cy="6.4" r="1.15" fill="#141729"/>
+        <circle cx="7.4" cy="4.3" r="1.15" fill="#141729"/>
+        <circle cx="10.4" cy="4.7" r="1.15" fill="#141729"/>
+        <circle cx="12.1" cy="6.8" r="1.15" fill="#141729"/>
+      </g>
+
+      <!-- Wi-Fi minimal icon -->
+      <g transform="translate(1024, 10)" stroke="#eef2f7" stroke-opacity="0.82" stroke-width="1.3" stroke-linecap="round" fill="none">
+        <path d="M1 4.2C4.2 1.3 8.8 1.3 12 4.2"/>
+        <path d="M3.2 6.8C5.1 5.0 7.9 5.0 9.8 6.8"/>
+        <circle cx="6.5" cy="9.5" r="1" fill="#eef2f7" stroke="none"/>
+      </g>
+
+      <!-- Battery icon -->
+      <g transform="translate(1050, 10)">
+        <rect x="0" y="1" width="20" height="10" rx="2.5" stroke="#eef2f7" stroke-opacity="0.72" stroke-width="1.1"/>
+        <rect x="2" y="3" width="14" height="6" rx="1.2" fill="#27d77a"/>
+        <rect x="21" y="4" width="1.8" height="4" rx="0.8" fill="#eef2f7" fill-opacity="0.65"/>
+      </g>
+
+      <!-- Clock -->
+      <text x="1086" y="20" font-weight="500" fill="#eef2f7" fill-opacity="0.9">Tue  9:41 AM</text>
+    </g>
+
+    <!-- ==================== WINDOW 1: TERMIUS DARK ==================== -->
+    <g filter="url(#winShadow)">
+      <g clip-path="url(#win1Clip)">
+        <!-- Window body -->
+        <rect x="34" y="62" width="424" height="516" fill="#141729"/>
+        <!-- Title bar -->
+        <rect x="34" y="62" width="424" height="36" fill="#1a1f36"/>
+        <line x1="34" y1="98" x2="458" y2="98" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+        <!-- Traffic lights -->
+        <circle cx="52" cy="80" r="5.5" fill="#ff5f57"/>
+        <circle cx="70" cy="80" r="5.5" fill="#febc2e"/>
+        <circle cx="88" cy="80" r="5.5" fill="#28c840"/>
+
+        <!-- Tabs -->
+        <rect x="108" y="68" width="122" height="24" rx="6" fill="#141729" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.8"/>
+        <circle cx="121" cy="80" r="3.2" fill="#21b568"/>
+        <text x="131" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" font-weight="600" fill="#eef2f7">api-server</text>
+
+        <rect x="236" y="68" width="90" height="24" rx="6" fill="#ffffff" fill-opacity="0.03"/>
+        <text x="252" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" font-weight="500" fill="#8893b0">deploy</text>
+
+        <!-- Theme badge in titlebar -->
+        <rect x="340" y="70" width="106" height="20" rx="10" fill="#21b568" fill-opacity="0.16" stroke="#21b568" stroke-opacity="0.45" stroke-width="0.8"/>
+        <text x="393" y="83.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" font-weight="600" fill="#4bf29c">Termius Dark</text>
+
+        <!-- Terminal Content (Termius Dark exact palette) -->
+        <g font-family="'JetBrainsMono Nerd Font Mono', 'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="11.5">
+          <!-- Prompt 1 -->
+          <text x="50" y="124">
+            <tspan fill="#4eb4ff" font-weight="700">~/code/ghostty-app</tspan>
+            <tspan fill="#6c7899"> on </tspan>
+            <tspan fill="#c08eff" font-weight="600">main</tspan>
+          </text>
+          <text x="50" y="143">
+            <tspan fill="#27d77a" font-weight="700">❯ </tspan>
+            <tspan fill="#eef2f7">cargo build --release</tspan>
+          </text>
+
+          <!-- Build Output -->
+          <text x="50" y="168">
+            <tspan fill="#4bf29c" font-weight="700">   Compiling</tspan>
+            <tspan fill="#d8e1ec"> osc-writer v1.4.0</tspan>
+          </text>
+          <text x="50" y="187">
+            <tspan fill="#4bf29c" font-weight="700">   Compiling</tspan>
+            <tspan fill="#d8e1ec"> theme-engine v1.4.0</tspan>
+          </text>
+          <text x="50" y="206">
+            <tspan fill="#4bf29c" font-weight="700">    Finished</tspan>
+            <tspan fill="#ffffff" font-weight="700"> release</tspan>
+            <tspan fill="#6c7899"> [optimized] in 1.18s</tspan>
+          </text>
+
+          <!-- Prompt 2 -->
+          <text x="50" y="238">
+            <tspan fill="#4eb4ff" font-weight="700">~/code/ghostty-app</tspan>
+            <tspan fill="#6c7899"> on </tspan>
+            <tspan fill="#c08eff" font-weight="600">main</tspan>
+          </text>
+          <text x="50" y="257">
+            <tspan fill="#27d77a" font-weight="700">❯ </tspan>
+            <tspan fill="#eef2f7">git status -sb</tspan>
+          </text>
+          <text x="50" y="280">
+            <tspan fill="#66ffec" font-weight="700">## </tspan>
+            <tspan fill="#ffffff" font-weight="700">main</tspan>
+            <tspan fill="#6c7899">...origin/main</tspan>
+          </text>
+          <text x="50" y="299">
+            <tspan fill="#ffe58f" font-weight="700"> M </tspan>
+            <tspan fill="#eef2f7">Sources/Core/GhosttyBridge.swift</tspan>
+          </text>
+          <text x="50" y="318">
+            <tspan fill="#4bf29c" font-weight="700"> A </tspan>
+            <tspan fill="#eef2f7">themes/Termius Dark</tspan>
+          </text>
+          <text x="50" y="337">
+            <tspan fill="#4bf29c" font-weight="700"> A </tspan>
+            <tspan fill="#eef2f7">themes/Termius Soft Light</tspan>
+          </text>
+
+          <!-- Prompt 3: benchmark -->
+          <text x="50" y="369">
+            <tspan fill="#4eb4ff" font-weight="700">~/code/ghostty-app</tspan>
+            <tspan fill="#6c7899"> on </tspan>
+            <tspan fill="#c08eff" font-weight="600">main</tspan>
+          </text>
+          <text x="50" y="388">
+            <tspan fill="#27d77a" font-weight="700">❯ </tspan>
+            <tspan fill="#eef2f7">./scripts/check-osc.sh</tspan>
+          </text>
+
+          <!-- Highlighted selection row demo -->
+          <rect x="46" y="400" width="388" height="20" rx="4" fill="#2a3d66"/>
+          <text x="50" y="414">
+            <tspan fill="#4bf29c" font-weight="700">PASS</tspan>
+            <tspan fill="#ffffff"> OSC 4/10/11/12 applied in 0.8ms</tspan>
+          </text>
+          <text x="50" y="435">
+            <tspan fill="#4bf29c" font-weight="700">PASS</tspan>
+            <tspan fill="#d8e1ec"> ghostty +validate-config </tspan>
+            <tspan fill="#66ffec" font-weight="600">exit=0</tspan>
+          </text>
+          <text x="50" y="454">
+            <tspan fill="#7ccaff" font-weight="700">INFO</tspan>
+            <tspan fill="#d8e1ec"> focus preserved: </tspan>
+            <tspan fill="#ffe58f" font-weight="600">0 steals</tspan>
+          </text>
+          <text x="50" y="473">
+            <tspan fill="#6c7899">// bold-color=bright · linear-corrected</tspan>
+          </text>
+
+          <!-- Active Prompt with Emerald Bar Cursor -->
+          <text x="50" y="508">
+            <tspan fill="#4eb4ff" font-weight="700">~/code/ghostty-app</tspan>
+            <tspan fill="#6c7899"> on </tspan>
+            <tspan fill="#c08eff" font-weight="600">main</tspan>
+          </text>
+          <text x="50" y="528">
+            <tspan fill="#27d77a" font-weight="700">❯ </tspan>
+            <tspan fill="#eef2f7">ghostty +version</tspan>
+          </text>
+          <rect x="181" y="516" width="2.2" height="15" rx="1" fill="#21b568"/>
+        </g>
+
+        <!-- Bottom subtle scope ribbon inside Window 1 -->
+        <rect x="34" y="550" width="424" height="28" fill="#101323"/>
+        <line x1="34" y1="550" x2="458" y2="550" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+        <text x="50" y="568" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10.5" fill="#8e9bb8">
+          <tspan fill="#4bf29c" font-weight="600">Window 1</tspan>
+          <tspan>  ·  Independent OSC Override  ·  JetBrainsMono NF 13pt</tspan>
+        </text>
+      </g>
+      <!-- Outer window crisp stroke -->
+      <rect x="34" y="62" width="424" height="516" rx="13" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    </g>
+
+    <!-- ==================== WINDOW 2: TERMIUS SOFT LIGHT ==================== -->
+    <g filter="url(#winShadow)">
+      <g clip-path="url(#win2Clip)">
+        <!-- Window body -->
+        <rect x="476" y="84" width="388" height="494" fill="#f6f7fb"/>
+        <!-- Light title bar -->
+        <rect x="476" y="84" width="388" height="36" fill="#ebeff6"/>
+        <line x1="476" y1="120" x2="864" y2="120" stroke="#1e2235" stroke-opacity="0.09" stroke-width="1"/>
+
+        <!-- Traffic lights -->
+        <circle cx="494" cy="102" r="5.5" fill="#ff5f57"/>
+        <circle cx="512" cy="102" r="5.5" fill="#febc2e"/>
+        <circle cx="530" cy="102" r="5.5" fill="#28c840"/>
+
+        <!-- Active Tab -->
+        <rect x="548" y="90" width="112" height="24" rx="6" fill="#f6f7fb" stroke="#1e2235" stroke-opacity="0.10" stroke-width="0.8"/>
+        <circle cx="561" cy="102" r="3.2" fill="#1f8ef2"/>
+        <text x="571" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" font-weight="600" fill="#1e2235">docs-site</text>
+
+        <!-- Theme pill -->
+        <rect x="670" y="92" width="124" height="20" rx="10" fill="#155eb8" fill-opacity="0.11" stroke="#155eb8" stroke-opacity="0.30" stroke-width="0.8"/>
+        <text x="732" y="105.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" font-weight="600" fill="#155eb8">Termius Soft Light</text>
+
+        <!-- Terminal Content (Termius Soft Light exact WCAG AA palette — kept inside x=492..804 so completely unobstructed!) -->
+        <g font-family="'JetBrainsMono Nerd Font Mono', 'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="11.5">
+          <text x="492" y="146">
+            <tspan fill="#155eb8" font-weight="700">~/docs/notes</tspan>
+            <tspan fill="#5e6782"> on </tspan>
+            <tspan fill="#7344c4" font-weight="600">v1.0</tspan>
+          </text>
+          <text x="492" y="165">
+            <tspan fill="#137a47" font-weight="700">❯ </tspan>
+            <tspan fill="#1e2235">swift test --parallel</tspan>
+          </text>
+
+          <text x="492" y="191">
+            <tspan fill="#0b727a" font-weight="700">Suite </tspan>
+            <tspan fill="#1e2235" font-weight="700">GhosttyStudioTests</tspan>
+          </text>
+          <text x="492" y="211">
+            <tspan fill="#137a47" font-weight="700">  ✓ </tspan>
+            <tspan fill="#1e2235">parseBuiltInThemes (819)</tspan>
+          </text>
+          <text x="492" y="230">
+            <tspan fill="#137a47" font-weight="700">  ✓ </tspan>
+            <tspan fill="#1e2235">atomicConfigValidate</tspan>
+          </text>
+          <text x="492" y="249">
+            <tspan fill="#137a47" font-weight="700">  ✓ </tspan>
+            <tspan fill="#1e2235">replayTabOverrides</tspan>
+          </text>
+          <text x="492" y="268">
+            <tspan fill="#137a47" font-weight="700">  ✓ </tspan>
+            <tspan fill="#1e2235">zeroFocusStealCheck</tspan>
+          </text>
+
+          <!-- Selection highlight block -->
+          <rect x="488" y="280" width="314" height="20" rx="4" fill="#d6e6ff"/>
+          <text x="492" y="294">
+            <tspan fill="#141729" font-weight="700">4 passed</tspan>
+            <tspan fill="#141729"> · 0 failed · </tspan>
+            <tspan fill="#155eb8" font-weight="700">0.24s</tspan>
+          </text>
+
+          <text x="492" y="328">
+            <tspan fill="#155eb8" font-weight="700">~/docs/notes</tspan>
+            <tspan fill="#5e6782"> on </tspan>
+            <tspan fill="#7344c4" font-weight="600">v1.0</tspan>
+          </text>
+          <text x="492" y="347">
+            <tspan fill="#137a47" font-weight="700">❯ </tspan>
+            <tspan fill="#1e2235">cat theme.summary</tspan>
+          </text>
+
+          <text x="492" y="372">
+            <tspan fill="#7344c4" font-weight="700">theme</tspan>
+            <tspan fill="#5e6782">    = </tspan>
+            <tspan fill="#137a47" font-weight="600">Termius Soft Light</tspan>
+          </text>
+          <text x="492" y="391">
+            <tspan fill="#7344c4" font-weight="700">contrast</tspan>
+            <tspan fill="#5e6782"> = </tspan>
+            <tspan fill="#945f00" font-weight="600">WCAG AA (≥4.5:1)</tspan>
+          </text>
+          <text x="492" y="410">
+            <tspan fill="#7344c4" font-weight="700">bold</tspan>
+            <tspan fill="#5e6782">     = </tspan>
+            <tspan fill="#155eb8" font-weight="600">bright</tspan>
+          </text>
+          <text x="492" y="429">
+            <tspan fill="#7344c4" font-weight="700">scope</tspan>
+            <tspan fill="#5e6782">    = </tspan>
+            <tspan fill="#0b727a" font-weight="600">Window 2 (Live OSC)</tspan>
+          </text>
+
+          <text x="492" y="466">
+            <tspan fill="#5e6782">// Daylight docs &amp; dark code</tspan>
+          </text>
+          <text x="492" y="485">
+            <tspan fill="#5e6782">// running simultaneously.</tspan>
+          </text>
+
+          <!-- Prompt with azure bar cursor -->
+          <text x="492" y="520">
+            <tspan fill="#137a47" font-weight="700">❯ </tspan>
+            <tspan fill="#1e2235">ls themes/</tspan>
+          </text>
+          <rect x="579" y="508" width="2.2" height="15" rx="1" fill="#1f8ef2"/>
+        </g>
+
+        <!-- Bottom subtle scope ribbon inside Window 2 -->
+        <rect x="476" y="550" width="388" height="28" fill="#eaedf6"/>
+        <line x1="476" y1="550" x2="864" y2="550" stroke="#1e2235" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="492" y="568" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10.5" fill="#4f5870">
+          <tspan fill="#155eb8" font-weight="600">Window 2</tspan>
+          <tspan>  ·  Independent Light Override</tspan>
+        </text>
+      </g>
+      <rect x="476" y="84" width="388" height="494" rx="13" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- ==================== BOTTOM FEATURE PILLS (LEFT / CENTER) ==================== -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" font-weight="500">
+      <rect x="34" y="594" width="132" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <circle cx="48" cy="607" r="3.5" fill="#27d77a"/>
+      <text x="58" y="611" fill="#d8e1ec">Zero Focus Steal</text>
+
+      <rect x="176" y="594" width="186" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <circle cx="190" cy="607" r="3.5" fill="#4eb4ff"/>
+      <text x="200" y="611" fill="#d8e1ec">Per-Window &amp; Per-Tab OSC</text>
+
+      <rect x="372" y="594" width="136" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <circle cx="386" cy="607" r="3.5" fill="#c08eff"/>
+      <text x="396" y="611" fill="#d8e1ec">822+ Live Themes</text>
+
+      <rect x="518" y="594" width="166" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <circle cx="532" cy="607" r="3.5" fill="#ffd466"/>
+      <text x="542" y="611" fill="#d8e1ec">Pure Swift 6 · Zero Deps</text>
+    </g>
+
+    <!-- ==================== FLOATING FROSTED GHOSTTY STUDIO PANEL ==================== -->
+    <g filter="url(#panelShadow)">
+      <!-- Main panel container -->
+      <rect x="816" y="42" width="352" height="570" rx="15" fill="url(#panelBg)"/>
+      <!-- Inner top specular highlight -->
+      <rect x="817" y="43" width="350" height="568" rx="14" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="836" y1="43.5" x2="1148" y2="43.5" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+
+      <!-- 1. Header Row (y=58..92) -->
+      <g>
+        <!-- Brand mark icon -->
+        <rect x="830" y="61" width="26" height="26" rx="7" fill="url(#brandGrad)"/>
+        <g transform="translate(835.5, 66.5)">
+          <path d="M7.5 0.8C3.8 0.8 0.8 3.6 0.8 7.1C0.8 10.6 3.6 13.3 7.1 13.3C8.1 13.3 8.7 12.6 8.7 11.9C8.7 11.5 8.5 11.1 8.3 10.8C8.1 10.5 8.0 10.2 8.0 9.9C8.0 9.3 8.5 8.8 9.1 8.8H10.6C12.6 8.8 14.2 7.3 14.2 5.3C14.2 2.8 11.2 0.8 7.5 0.8Z" fill="#ffffff"/>
+          <circle cx="4.7" cy="6.0" r="1.05" fill="#21b568"/>
+          <circle cx="7.0" cy="4.0" r="1.05" fill="#29b28a"/>
+          <circle cx="9.8" cy="4.4" r="1.05" fill="#35ade6"/>
+          <circle cx="11.4" cy="6.4" r="1.05" fill="#45a8fa"/>
+        </g>
+
+        <text x="865" y="72.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" font-weight="700" fill="#ffffff">Ghostty Studio</text>
+        <circle cx="868" cy="84" r="3" fill="#27d77a"/>
+        <text x="876" y="87.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10.2" font-weight="500" fill="#9aa6c4">Window 1 · Termius Dark</text>
+
+        <!-- Action buttons: Refresh, Pin (active), Close -->
+        <rect x="1074" y="63" width="24" height="24" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.7"/>
+        <path d="M1089.5 72.2 A4.8 4.8 0 1 0 1090.5 76.5 M1089.5 72.2 L1089.5 69.2 M1089.5 72.2 L1086.5 72.2" stroke="#c5cfe6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+        <rect x="1102" y="63" width="24" height="24" rx="6" fill="#ff9f0a" fill-opacity="0.18" stroke="#ff9f0a" stroke-opacity="0.45" stroke-width="0.8"/>
+        <path d="M1114 69.5 L1117.5 73 L1115.2 75.3 L1114 79.5 L1112.8 75.3 L1110.5 73 Z" fill="#ffb340"/>
+
+        <rect x="1130" y="63" width="24" height="24" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.7"/>
+        <path d="M1138.5 71.5 L1145.5 78.5 M1145.5 71.5 L1138.5 78.5" stroke="#c5cfe6" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- 2. Scope Bar: Global | Window (active) | Tab + Target Picker -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11">
+        <rect x="830" y="100" width="286" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.8"/>
+        <!-- Global -->
+        <text x="878" y="118" text-anchor="middle" font-weight="500" fill="#9aa6c4">Global</text>
+        <!-- Window (active pill) -->
+        <rect x="926" y="103" width="94" height="22" rx="6" fill="#45a9f9" fill-opacity="0.24" stroke="#45a9f9" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="973" y="118" text-anchor="middle" font-weight="600" fill="#ffffff">Window</text>
+        <!-- Tab -->
+        <text x="1068" y="118" text-anchor="middle" font-weight="500" fill="#9aa6c4">Tab</text>
+
+        <!-- Target Picker toggle button -->
+        <rect x="1122" y="100" width="32" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.8"/>
+        <path d="M1133.5 112 L1138 116.5 L1142.5 112" stroke="#c5cfe6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+
+      <!-- 3. Mode Switcher: Themes (active) | Typography -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5">
+        <rect x="830" y="136" width="324" height="26" rx="7.5" fill="#0d101c" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.8"/>
+        <rect x="832.5" y="138.5" width="159" height="21" rx="5.8" fill="#ffffff" fill-opacity="0.14"/>
+        <text x="912" y="153" text-anchor="middle" font-weight="600" fill="#ffffff">Themes</text>
+        <text x="1072" y="153" text-anchor="middle" font-weight="500" fill="#9aa6c4">Typography</text>
+      </g>
+
+      <!-- 4. Search Bar -->
+      <g>
+        <rect x="830" y="170" width="324" height="28" rx="8" fill="#0e111f" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.11" stroke-width="0.9"/>
+        <circle cx="845" cy="183.5" r="4.5" stroke="#8893b0" stroke-width="1.3" fill="none"/>
+        <line x1="848.5" y1="187" x2="851.5" y2="190" stroke="#8893b0" stroke-width="1.3" stroke-linecap="round"/>
+        <text x="860" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#7782a0">Search 822+ themes...</text>
+        <rect x="1116" y="176" width="30" height="16" rx="4" fill="#ffffff" fill-opacity="0.07"/>
+        <text x="1131" y="187.5" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="9.5" fill="#9aa6c4">822</text>
+      </g>
+
+      <!-- 5. Filter Pills -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10.2">
+        <rect x="830" y="206" width="66" height="22" rx="11" fill="#21b568" fill-opacity="0.22" stroke="#21b568" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="863" y="220.5" text-anchor="middle" font-weight="600" fill="#5ff5a8">Featured</text>
+
+        <rect x="902" y="206" width="46" height="22" rx="11" fill="#ffffff" fill-opacity="0.06"/>
+        <text x="925" y="220.5" text-anchor="middle" font-weight="500" fill="#a2aec9">Dark</text>
+
+        <rect x="954" y="206" width="48" height="22" rx="11" fill="#ffffff" fill-opacity="0.06"/>
+        <text x="978" y="220.5" text-anchor="middle" font-weight="500" fill="#a2aec9">Light</text>
+
+        <rect x="1008" y="206" width="66" height="22" rx="11" fill="#ffffff" fill-opacity="0.06"/>
+        <text x="1041" y="220.5" text-anchor="middle" font-weight="500" fill="#a2aec9">Favorites</text>
+
+        <rect x="1080" y="206" width="36" height="22" rx="11" fill="#ffffff" fill-opacity="0.06"/>
+        <text x="1098" y="220.5" text-anchor="middle" font-weight="500" fill="#a2aec9">All</text>
+      </g>
+
+      <!-- 6. Theme Rows (6 crisp rows: y=238, 291, 344, 397, 450, 503; each h=47) -->
+      <!-- Row 1: Termius Dark (ACTIVE) -->
+      <g>
+        <rect x="830" y="238" width="324" height="47" rx="9" fill="url(#activeRowGrad)" stroke="#27d77a" stroke-opacity="0.55" stroke-width="1"/>
+        <!-- Swatch -->
+        <rect x="839" y="247" width="44" height="29" rx="6" fill="#141729" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+        <rect x="844" y="253" width="18" height="2.6" rx="1.3" fill="#eef2f7"/>
+        <rect x="865" y="253" width="11" height="2.6" rx="1.3" fill="#21b568"/>
+        <circle cx="847" cy="267" r="2.7" fill="#ff5c6c"/>
+        <circle cx="854.5" cy="267" r="2.7" fill="#27d77a"/>
+        <circle cx="862" cy="267" r="2.7" fill="#ffd466"/>
+        <circle cx="869.5" cy="267" r="2.7" fill="#4eb4ff"/>
+        <circle cx="877" cy="267" r="2.7" fill="#22f7dc"/>
+        <!-- Labels -->
+        <text x="893" y="259" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="700" fill="#ffffff">Termius Dark</text>
+        <text x="893" y="274" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#8ee8b9">Custom · Active on Window 1</text>
+        <!-- Check & Star -->
+        <circle cx="1118" cy="261.5" r="8" fill="#21b568"/>
+        <path d="M1114.5 261.5 L1117 264 L1121.8 259" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M1139 255.8 L1140.7 259.3 L1144.6 259.9 L1141.8 262.6 L1142.4 266.5 L1139 264.6 L1135.6 266.5 L1136.2 262.6 L1133.4 259.9 L1137.3 259.3 Z" fill="#ffd466"/>
+      </g>
+
+      <!-- Row 2: Termius Dark Mint -->
+      <g>
+        <rect x="830" y="291" width="324" height="47" rx="9" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
+        <rect x="839" y="300" width="44" height="29" rx="6" fill="#1d2033" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.8"/>
+        <rect x="844" y="306" width="18" height="2.6" rx="1.3" fill="#00e080"/>
+        <rect x="865" y="306" width="11" height="2.6" rx="1.3" fill="#b5bd68"/>
+        <circle cx="847" cy="320" r="2.7" fill="#ff2c6d"/>
+        <circle cx="854.5" cy="320" r="2.7" fill="#19f9d8"/>
+        <circle cx="862" cy="320" r="2.7" fill="#ffb86c"/>
+        <circle cx="869.5" cy="320" r="2.7" fill="#45a9f9"/>
+        <circle cx="877" cy="320" r="2.7" fill="#b084eb"/>
+        <text x="893" y="312" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#eef2f7">Termius Dark Mint</text>
+        <text x="893" y="327" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#8c97b5">Custom · Dark · Bold Bright</text>
+        <path d="M1139 308.8 L1140.7 312.3 L1144.6 312.9 L1141.8 315.6 L1142.4 319.5 L1139 317.6 L1135.6 319.5 L1136.2 315.6 L1133.4 312.9 L1137.3 312.3 Z" fill="#ffd466"/>
+      </g>
+
+      <!-- Row 3: Termius Soft Light -->
+      <g>
+        <rect x="830" y="344" width="324" height="47" rx="9" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
+        <rect x="839" y="353" width="44" height="29" rx="6" fill="#f6f7fb" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.8"/>
+        <rect x="844" y="359" width="18" height="2.6" rx="1.3" fill="#1e2235"/>
+        <rect x="865" y="359" width="11" height="2.6" rx="1.3" fill="#1f8ef2"/>
+        <circle cx="847" cy="373" r="2.7" fill="#c92a3e"/>
+        <circle cx="854.5" cy="373" r="2.7" fill="#137a47"/>
+        <circle cx="862" cy="373" r="2.7" fill="#945f00"/>
+        <circle cx="869.5" cy="373" r="2.7" fill="#155eb8"/>
+        <circle cx="877" cy="373" r="2.7" fill="#0b727a"/>
+        <text x="893" y="365" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#eef2f7">Termius Soft Light</text>
+        <text x="893" y="380" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#82bdf8">Custom · Active on Window 2</text>
+        <circle cx="1118" cy="367.5" r="4" fill="#45a9f9"/>
+        <path d="M1139 361.8 L1140.7 365.3 L1144.6 365.9 L1141.8 368.6 L1142.4 372.5 L1139 370.6 L1135.6 372.5 L1136.2 368.6 L1133.4 365.9 L1137.3 365.3 Z" fill="#ffd466"/>
+      </g>
+
+      <!-- Row 4: Catppuccin Mocha -->
+      <g>
+        <rect x="830" y="397" width="324" height="47" rx="9" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.7"/>
+        <rect x="839" y="406" width="44" height="29" rx="6" fill="#1e1e2e" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.8"/>
+        <rect x="844" y="412" width="18" height="2.6" rx="1.3" fill="#cdd6f4"/>
+        <rect x="865" y="412" width="11" height="2.6" rx="1.3" fill="#cba6f7"/>
+        <circle cx="847" cy="426" r="2.7" fill="#f38ba8"/>
+        <circle cx="854.5" cy="426" r="2.7" fill="#a6e3a1"/>
+        <circle cx="862" cy="426" r="2.7" fill="#f9e2af"/>
+        <circle cx="869.5" cy="426" r="2.7" fill="#89b4fa"/>
+        <circle cx="877" cy="426" r="2.7" fill="#94e2d5"/>
+        <text x="893" y="418" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#eef2f7">Catppuccin Mocha</text>
+        <text x="893" y="433" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#8c97b5">Built-in · Dark</text>
+        <path d="M1139 414.8 L1140.7 418.3 L1144.6 418.9 L1141.8 421.6 L1142.4 425.5 L1139 423.6 L1135.6 425.5 L1136.2 421.6 L1133.4 418.9 L1137.3 418.3 Z" stroke="#6c7899" stroke-width="1.1" fill="none"/>
+      </g>
+
+      <!-- Row 5: TokyoNight -->
+      <g>
+        <rect x="830" y="450" width="324" height="47" rx="9" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.7"/>
+        <rect x="839" y="459" width="44" height="29" rx="6" fill="#1a1b26" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.8"/>
+        <rect x="844" y="465" width="18" height="2.6" rx="1.3" fill="#c0caf5"/>
+        <rect x="865" y="465" width="11" height="2.6" rx="1.3" fill="#7aa2f7"/>
+        <circle cx="847" cy="479" r="2.7" fill="#f7768e"/>
+        <circle cx="854.5" cy="479" r="2.7" fill="#9ece6a"/>
+        <circle cx="862" cy="479" r="2.7" fill="#e0af68"/>
+        <circle cx="869.5" cy="479" r="2.7" fill="#7aa2f7"/>
+        <circle cx="877" cy="479" r="2.7" fill="#7dcfff"/>
+        <text x="893" y="471" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#eef2f7">TokyoNight</text>
+        <text x="893" y="486" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#8c97b5">Built-in · Dark</text>
+        <path d="M1139 467.8 L1140.7 471.3 L1144.6 471.9 L1141.8 474.6 L1142.4 478.5 L1139 476.6 L1135.6 478.5 L1136.2 474.6 L1133.4 471.9 L1137.3 471.3 Z" stroke="#6c7899" stroke-width="1.1" fill="none"/>
+      </g>
+
+      <!-- Row 6: Flexoki Dark -->
+      <g>
+        <rect x="830" y="503" width="324" height="47" rx="9" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.7"/>
+        <rect x="839" y="512" width="44" height="29" rx="6" fill="#100f0f" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.8"/>
+        <rect x="844" y="518" width="18" height="2.6" rx="1.3" fill="#cecdc3"/>
+        <rect x="865" y="518" width="11" height="2.6" rx="1.3" fill="#d0a215"/>
+        <circle cx="847" cy="532" r="2.7" fill="#d14d41"/>
+        <circle cx="854.5" cy="532" r="2.7" fill="#879a39"/>
+        <circle cx="862" cy="532" r="2.7" fill="#d0a215"/>
+        <circle cx="869.5" cy="532" r="2.7" fill="#4385be"/>
+        <circle cx="877" cy="532" r="2.7" fill="#3aa99f"/>
+        <text x="893" y="524" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#eef2f7">Flexoki Dark</text>
+        <text x="893" y="539" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="9.8" fill="#8c97b5">Built-in · Dark</text>
+        <path d="M1139 520.8 L1140.7 524.3 L1144.6 524.9 L1141.8 527.6 L1142.4 531.5 L1139 529.6 L1135.6 531.5 L1136.2 527.6 L1133.4 524.9 L1137.3 524.3 Z" stroke="#6c7899" stroke-width="1.1" fill="none"/>
+      </g>
+
+      <!-- 7. Footer Bar -->
+      <line x1="830" y1="564" x2="1154" y2="564" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+      <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif">
+        <rect x="830" y="574" width="116" height="24" rx="6" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.7"/>
+        <text x="888" y="590" text-anchor="middle" font-size="10.5" font-weight="500" fill="#d8e1ec">Reset to Global</text>
+
+        <text x="1062" y="589.5" text-anchor="end" font-size="10" fill="#8c97b5">Click to apply</text>
+        <rect x="1072" y="575" width="82" height="22" rx="6" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.7"/>
+        <text x="1113" y="589.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="10" font-weight="600" fill="#eef2f7">Opt+Shift+G</text>
+      </g>
+    </g>
+
+    <!-- Outer subtle canvas frame -->
+    <rect x="0.5" y="0.5" width="1199" height="639" rx="17.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+</svg>

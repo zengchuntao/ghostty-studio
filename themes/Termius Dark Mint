@@ -1,0 +1,25 @@
+# Termius Dark Mint — classic Termius slate-navy background with crisp mint foreground and luminous bright accents.
+background = #1d2033
+foreground = #00e080
+cursor-color = #b5bd68
+cursor-text = #1d2033
+selection-background = #323859
+selection-foreground = #ffffff
+bold-color = bright
+
+palette = 0=#525870
+palette = 1=#ff2c6d
+palette = 2=#19f9d8
+palette = 3=#ffb86c
+palette = 4=#45a9f9
+palette = 5=#ff75b5
+palette = 6=#b084eb
+palette = 7=#d6dce6
+palette = 8=#7e87a8
+palette = 9=#ff6696
+palette = 10=#5cffea
+palette = 11=#ffd499
+palette = 12=#78c8ff
+palette = 13=#ffa3cf
+palette = 14=#cfaeff
+palette = 15=#ffffff
